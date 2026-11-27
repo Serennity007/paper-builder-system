@@ -25,7 +25,6 @@
 ## 快速启动
 
 ```bash
-cd 06-组卷系统
 python backend/app.py     # 服务端模式（推荐）：Flask + SQLite 持久化 → http://localhost:8687
 python server.py          # 纯静态演示模式：sessionStorage，关标签页即重置（汇报现场兜底）
 ```
@@ -73,11 +72,11 @@ python server.py          # 纯静态演示模式：sessionStorage，关标签�
 
 **方式二：GitHub Pages 纯演示模式（静态兜底）**
 
-- **线上演示**：https://serennity007.github.io/paper-builder-demo/ （公开仓库 Serennity007/paper-builder-demo，中性命名；纯静态演示模式，无后端）
+- **线上演示**：暂未启用（`Serennity007/paper-builder-demo` 当前为 private 且未开启 Pages，原地址 404）；本地演示：运行 `python server.py` 后按控制台输出的地址打开（纯静态、无后端）
 - 演示模式覆盖：登录、题库、组卷台工作区、试卷库、打印、学生在线答题（演示答题码 `ZX2026`）、统计报告、备份导出——数据存 sessionStorage，关标签页即重置
 - 上传 / Excel 导入 / 审计日志为服务端功能，演示模式如实提示
-- **更新流程**：改 `06-组卷系统/` 下静态文件 → 复制 index/admin/answer/print.html 与 css/js/vendor/assets 进 `github-pages-repo/` → commit → push main → Pages 自动重发布（发布有 1–2 分钟延迟；浏览器若见旧版请强刷）
-- 本地推送副本：`06-组卷系统/github-pages-repo/`（git remote 已指向仓库）
+- **更新流程**：修改本仓库根目录的静态文件（index/admin/answer/print.html 与 css/js/vendor/assets）→ commit → push → 若演示仓库恢复公开且开启 Pages，再同步过去发布（发布有 1–2 分钟延迟；浏览器若见旧版请强刷）
+- 原交付集合中的 `06-组卷系统/` 与 `github-pages-repo/` 不包含在本单仓版本中
 
 ## 与学生进度追踪系统的关系
 
